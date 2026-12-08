@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+<rect width="900" height="620" rx="40" fill="#fff7f3"/>
+<circle cx="720" cy="115" r="95" fill="#ffd9cd"/>
+<rect x="155" y="355" width="590" height="120" rx="45" fill="#E67855"/>
+<path d="M245 355 L330 270 L565 270 L655 355 Z" fill="#E67855"/>
+<path d="M350 286 H545 L600 345 H300 Z" fill="#e8f1f8"/>
+<circle cx="280" cy="482" r="58" fill="#1f2937"/><circle cx="280" cy="482" r="27" fill="#d1d5db"/>
+<circle cx="635" cy="482" r="58" fill="#1f2937"/><circle cx="635" cy="482" r="27" fill="#d1d5db"/>
+<rect x="620" y="386" width="78" height="18" rx="9" fill="#fff"/>
+<text x="55" y="80" font-family="Arial" font-size="32" font-weight="700" fill="#1f2937">Scheduled Ride</text>
+<text x="55" y="118" font-family="Arial" font-size="15" font-weight="700" letter-spacing="2" fill="#E67855">SCHEDULED</text>
+<text x="665" y="570" font-family="Arial" font-size="15" font-weight="700" fill="#6b7280">BLAUESEP TAXI</text>
+</svg>

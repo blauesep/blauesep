@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="blauesep Taxi - local taxi rides, airport transfers, scheduled transportation, business travel, hotel transfers and event transportation.">
+<title>blauesep Taxi</title>
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topbar">Local Taxi · Airport Transfers · Scheduled Rides · Business Travel · Event Transportation</div>
+
+<header>
+  <div class="container nav">
+    <a href="#home" class="brand"><img src="assets/logo.svg" alt="blauesep Taxi"></a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#booking">Book a Ride</a>
+      <a href="#airport">Airport</a>
+      <a href="#business">Business</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#booking" class="navbtn">Request a Ride</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">PASSENGER TRANSPORTATION</span>
+      <h1>Reliable rides with a clean, modern experience.</h1>
+      <p>blauesep Taxi presents local taxi service, airport transfers, scheduled rides, business transportation, hotel transfers, and event transportation through a professional mamey-colored digital experience.</p>
+      <div class="actions">
+        <a href="#booking" class="btn primary">Request a Ride</a>
+        <a href="#services" class="btn secondary">Explore Services</a>
+      </div>
+      <div class="mini"><span>Local Rides</span><span>Airport</span><span>Scheduled</span><span>Business</span></div>
+    </div>
+
+    <div class="hero-card">
+      <div class="cityline"></div>
+      <div class="taxi">
+        <div class="taxi-top"></div>
+        <div class="taxi-light">TAXI</div>
+        <div class="wheel w1"></div>
+        <div class="wheel w2"></div>
+      </div>
+      <div class="hero-note">
+        <small>RIDE REQUEST</small>
+        <strong>Simple. Clear. Professional.</strong>
+        <span>Demo booking</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="container strip-grid">
+    <span>LOCAL TAXI</span><span>AIRPORT</span><span>HOTELS</span><span>EVENTS</span><span>BUSINESS</span>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">TRANSPORTATION SERVICES</span><h2>Ride options for everyday trips and planned travel.</h2></div>
+      <p>All service names and starting fares shown here are demo content. Replace them with your verified service area, pricing, policies, and availability before commercial use.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="filters">
+        <button class="filter active" data-filter="All">All</button>
+        <button class="filter" data-filter="Local">Local</button>
+        <button class="filter" data-filter="Airport">Airport</button>
+        <button class="filter" data-filter="Business">Business</button>
+        <button class="filter" data-filter="Hotel">Hotel</button>
+        <button class="filter" data-filter="Events">Events</button>
+        <button class="filter" data-filter="Scheduled">Scheduled</button>
+      </div>
+    </div>
+
+    <div id="serviceGrid" class="service-grid"></div>
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <div class="container booking-grid">
+    <div>
+      <span class="eyebrow light">BOOK A RIDE</span>
+      <h2>Plan your next pickup in a few simple steps.</h2>
+      <p>Use the demo form to present the information normally needed for a ride request. A submitted request should not be considered confirmed until the transportation provider accepts it.</p>
+      <div class="booking-points">
+        <span>Pickup location</span>
+        <span>Destination</span>
+        <span>Date & time</span>
+        <span>Passenger count</span>
+      </div>
+    </div>
+    <form id="rideForm">
+      <input required placeholder="Pickup location">
+      <input required placeholder="Destination">
+      <div class="two">
+        <input type="date" required>
+        <input type="time" required>
+      </div>
+      <div class="two">
+        <select><option>1 passenger</option><option>2 passengers</option><option>3 passengers</option><option>4 passengers</option></select>
+        <select><option>Local ride</option><option>Airport transfer</option><option>Business ride</option><option>Hotel transfer</option><option>Event transportation</option></select>
+      </div>
+      <textarea rows="4" placeholder="Additional ride information"></textarea>
+      <button class="btn white" type="submit">Submit Demo Ride Request</button>
+      <small>Demo form only. Connect your official secure booking system before commercial use.</small>
+    </form>
+  </div>
+</section>
+
+<section class="section" id="airport">
+<div class="container split-info">
+  <div>
+    <span class="eyebrow">AIRPORT TRANSFERS</span>
+    <h2>Transportation built around your travel schedule.</h2>
+    <p>Airport ride information can include flight timing, pickup location, luggage requirements, passenger count, hotel or residential destination, and reservation confirmation.</p>
+  </div>
+  <div class="info-card">
+    <h3>Airport ride checklist</h3>
+    <ul>
+      <li>Confirm pickup date and time</li>
+      <li>Allow time for traffic and airport procedures</li>
+      <li>Verify terminal or pickup zone</li>
+      <li>Confirm luggage and passenger requirements</li>
+      <li>Keep reservation confirmation available</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<section class="business section" id="business">
+<div class="container">
+  <div class="section-head centered"><div><span class="eyebrow">BUSINESS TRANSPORTATION</span><h2>Professional rides for meetings, hotels, and corporate travel.</h2></div></div>
+  <div class="business-grid">
+    <article><span>01</span><h3>Office Transportation</h3><p>Point-to-point transportation for employees, meetings, and professional appointments.</p></article>
+    <article><span>02</span><h3>Hotel Transfers</h3><p>Transportation between hotels, airports, offices, restaurants, and business locations.</p></article>
+    <article><span>03</span><h3>Client Transportation</h3><p>Organized ride planning for clients, visitors, and business guests.</p></article>
+    <article><span>04</span><h3>Scheduled Travel</h3><p>Advance ride requests for planned business transportation and recurring needs.</p></article>
+  </div>
+</div>
+</section>
+
+<section class="section faq" id="faq">
+<div class="container">
+  <div class="section-head"><div><span class="eyebrow">FAQ</span><h2>Important transportation information.</h2></div></div>
+  <details><summary>Are the fares on this website final?</summary><p>No. The fares shown are demo starting prices only. Real fares may depend on distance, time, traffic, tolls, waiting time, local rules, and other factors.</p></details>
+  <details><summary>Does submitting the ride form confirm a reservation?</summary><p>No. A ride request should only be considered confirmed after the transportation provider officially accepts it.</p></details>
+  <details><summary>Can this website be published on GitHub Pages?</summary><p>Yes. It is fully static and index.html is placed directly in the root of the ZIP.</p></details>
+  <details><summary>What should be verified before commercial use?</summary><p>Service area, fares, operating hours, driver requirements, insurance, vehicle inspection, passenger capacity, local licensing, and all applicable transportation rules.</p></details>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container contact-grid">
+  <div>
+    <span class="eyebrow light">CONTACT</span>
+    <h2>Transportation questions and customer support.</h2>
+    <p>Use this section for ride questions, airport transfers, business transportation, hotel transfers, events, partnerships, or general support.</p>
+  </div>
+  <form id="contactForm">
+    <input required placeholder="Name">
+    <input type="email" required placeholder="Email">
+    <select>
+      <option>Ride information</option>
+      <option>Airport transfer</option>
+      <option>Business transportation</option>
+      <option>Hotel transfer</option>
+      <option>Event transportation</option>
+      <option>General inquiry</option>
+    </select>
+    <textarea rows="5" placeholder="How can we help?"></textarea>
+    <button class="btn white" type="submit">Send Demo Inquiry</button>
+    <small>Demo form only. Connect your official contact workflow before commercial use.</small>
+  </form>
+</div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <img src="assets/logo.svg" class="footer-logo" alt="blauesep Taxi">
+      <p>Local rides, airport transfers, scheduled transportation, business travel, hotel transfers, and event transportation.</p>
+    </div>
+    <div><strong>Services</strong><a href="#services">Ride Options</a><a href="#airport">Airport</a><a href="#business">Business</a></div>
+    <div><strong>Support</strong><a href="#booking">Book a Ride</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+  </div>
+  <div class="container copyright">© 2026 blauesep Taxi · Demo transportation website</div>
+</footer>
+
+<div id="overlay"></div>
+<div id="modal" class="modal">
+  <div class="modal-card">
+    <button id="closeModal">×</button>
+    <img id="mimg" alt="">
+    <div class="modal-copy">
+      <span id="mcat" class="eyebrow"></span>
+      <h2 id="mname"></h2>
+      <strong id="mprice"></strong>
+      <p id="mdesc"></p>
+      <a href="#booking" class="btn primary" id="mbook">Request This Ride</a>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

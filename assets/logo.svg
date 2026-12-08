@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="110" viewBox="0 0 650 110">
+<rect x="8" y="10" width="88" height="88" rx="26" fill="#E86F51"/>
+<path d="M20 59 L30 42 L43 34 H66 L79 43 L86 59 H79 C77 70 67 76 57 71 C52 77 39 76 35 66 H20Z" fill="#fff"/>
+<rect x="38" y="27" width="29" height="9" rx="4" fill="#fff"/>
+<circle cx="39" cy="62" r="7" fill="#E86F51"/><circle cx="69" cy="62" r="7" fill="#E86F51"/>
+<text x="118" y="60" font-family="Arial" font-size="40" font-weight="700" fill="#1f2937">blauesep</text>
+<text x="120" y="86" font-family="Arial" font-size="15" font-weight="700" letter-spacing="6" fill="#E86F51">TAXI</text>
+</svg>
